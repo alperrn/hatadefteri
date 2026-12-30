@@ -1,0 +1,17 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies & Build
+node_modules
+dist
+dist-ssr
+
+# Platform & Editor
+.vercel
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.log
