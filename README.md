@@ -64,18 +64,6 @@
 
 ---
 
-## 📸 Ekran Görüntüleri
-
-<p align="center">
-  <i>(Buraya projenizin ekran görüntülerini veya GIF'lerini ekleyebilirsiniz)</i>
-</p>
-
-| Öğrenci Dashboard | Admin Paneli | Soru Detayı |
-| :---: | :---: | :---: |
-| <img src="https://via.placeholder.com/300x200?text=Ogrenci+Dashboard" width="250" /> | <img src="https://via.placeholder.com/300x200?text=Admin+Paneli" width="250" /> | <img src="https://via.placeholder.com/300x200?text=Soru+Detayi" width="250" /> |
-
----
-
 ## 🛠️ Kurulum
 
 Proje Vercel üzerinde otomatik deployment (CI/CD) yapısına sahiptir. Lokalinizde çalıştırmak için:
